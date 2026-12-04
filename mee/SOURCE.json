@@ -1,0 +1,12 @@
+{
+  "Jiro": {
+    "agent": "Jiro",
+    "bytes": 27373,
+    "control": "Jarvis Mee Agents",
+    "global": "MeeJiro",
+    "mee_rev": 16,
+    "path": "mee/jiro.js",
+    "sha256": "15fa435c17db8cb30c621029be5bf641fedf3bef8cdf65627f5e04a67933cd56",
+    "source": "docs/Mee Agents/Jiro/jiro.js"
+  }
+}
